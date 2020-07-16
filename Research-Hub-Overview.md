@@ -24,6 +24,8 @@ From the Extension and Coding Guide (attached below):
   * Including items on the graph view guides graph-based Recommendations (using link walking and analysis)
 * Extensible to any feature set that MarkLogic generally supports, including compliance, 360-degree views of key business entities, analytics, powering other applications in an enterprise via REST or SOAP calls
 
+## Research Hubs are Data Hubs - plus supporting code and a GUI
+
 A lot of the capabilities in the framework, and steps in the document, are regular "Data Hub" implementation steps. Building flows and steps within those flows, implementing model-to-model data mappings, inserting triples via TDEs (template driven extraction templates). But some of it is specific guidance that comprise a tried-and-true path to building a powerful data hub, and of course the framework provides code and examples to accelerate along this path.
 
 Also, because there is a complex "pharma-research" example included, and a much simpler HR360 example, teams can start by extending and tweaking, rather than trying to invent a Data Hub application architecture from scratch. For new users of the Research Hub (or the Data Hub) a good place to start is the simpler HR360 example.

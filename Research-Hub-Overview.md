@@ -32,3 +32,5 @@ Also, because there is a complex "pharma-research" example included, and a much 
 
 If HR and pharma data is not what you need, or the specific data sets are not ideal for you, start with an "empty" project and build your own entities. If those data sets work for you, you might start with one of the example applications and modify it.
 
+Getting Started
+Check out more documentation and videos here: [[Research Hub Configuration and Coding Guidance]]

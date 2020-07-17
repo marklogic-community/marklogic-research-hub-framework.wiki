@@ -12,8 +12,8 @@ This guide is also checked in, so if you have cloned the repo, you have it alrea
 ## Tutorial Videos
 This series of tutorial videos shows how to extend the Research Hub, and where to make changes to customize all aspects, from facets to graph appearance to the various Entities included.
 
-1.      https://youtu.be/aT9-bcYuuhw
-2.      https://youtu.be/lvtq1ut1pXI
-3.      https://youtu.be/UvSigl1AtBs
-4.      https://youtu.be/YQGRtBwJBgg
-5.      https://youtu.be/CfZEJZJWK9U 
+1.      [Download and Setup](https://youtu.be/aT9-bcYuuhw)
+2.      [Ingest and map two Entities: person and position](https://youtu.be/lvtq1ut1pXI)
+3.      [GUI Setup and initial Entity configuration for RH](https://youtu.be/UvSigl1AtBs)
+4.      [Customize the GUI to show the new Entities](https://youtu.be/YQGRtBwJBgg)
+5.      [Setting up the graph and RDF for the entities](https://youtu.be/CfZEJZJWK9U) 
